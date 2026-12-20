@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use label-audit in your work, please cite the software as shown below."
+type: software
+title: "label-audit: A Rust library for detecting likely classification label errors"
+authors:
+  - name: "label-audit contributors"
+version: "0.2.1"
+license: MIT
+repository-code: "https://github.com/giusdp45/label-audit"
+url: "https://crates.io/crates/label-audit"

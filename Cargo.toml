@@ -1,0 +1,12 @@
+[package]
+name = "label-audit"
+version = "0.2.1"
+edition = "2021"
+rust-version = "1.70"
+description = "A dependency-free Rust library that uses classifier predictions to find likely labeling mistakes and rank examples for human review."
+repository = "https://github.com/giusdp45/label-audit"
+documentation = "https://docs.rs/label-audit"
+license = "MIT"
+keywords = ["machine-learning", "classification", "data-quality", "confident-learning"]
+categories = ["science", "algorithms"]
+include = ["/src/", "/examples/", "/tests/", "/README.md", "/LICENSE", "/CITATION.cff", "/evaluation/"]
